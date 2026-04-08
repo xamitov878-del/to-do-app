@@ -1,0 +1,220 @@
+/* montserrat-300 - latin */
+@font-face {
+    font-display: swap;
+    /* Check https://developer.mozilla.org/en-US/docs/Web/CSS/@font-face/font-display for other options. */
+    font-family: 'Montserrat';
+    font-style: normal;
+    font-weight: 300;
+    src: url('../fonts/montserrat-v31-latin-300.woff2') format('woff2');
+    /* Chrome 36+, Opera 23+, Firefox 39+, Safari 12+, iOS 10+ */
+}
+
+/* montserrat-regular - latin */
+@font-face {
+    font-display: swap;
+    /* Check https://developer.mozilla.org/en-US/docs/Web/CSS/@font-face/font-display for other options. */
+    font-family: 'Montserrat';
+    font-style: normal;
+    font-weight: 400;
+    src: url('../fonts/montserrat-v31-latin-regular.woff2') format('woff2');
+    /* Chrome 36+, Opera 23+, Firefox 39+, Safari 12+, iOS 10+ */
+}
+
+/* montserrat-500 - latin */
+@font-face {
+    font-display: swap;
+    /* Check https://developer.mozilla.org/en-US/docs/Web/CSS/@font-face/font-display for other options. */
+    font-family: 'Montserrat';
+    font-style: normal;
+    font-weight: 500;
+    src: url('../fonts/montserrat-v31-latin-500.woff2') format('woff2');
+    /* Chrome 36+, Opera 23+, Firefox 39+, Safari 12+, iOS 10+ */
+}
+
+/* montserrat-600 - latin */
+@font-face {
+    font-display: swap;
+    /* Check https://developer.mozilla.org/en-US/docs/Web/CSS/@font-face/font-display for other options. */
+    font-family: 'Montserrat';
+    font-style: normal;
+    font-weight: 600;
+    src: url('../fonts/montserrat-v31-latin-600.woff2') format('woff2');
+    /* Chrome 36+, Opera 23+, Firefox 39+, Safari 12+, iOS 10+ */
+}
+
+/* montserrat-700 - latin */
+@font-face {
+    font-display: swap;
+    /* Check https://developer.mozilla.org/en-US/docs/Web/CSS/@font-face/font-display for other options. */
+    font-family: 'Montserrat';
+    font-style: normal;
+    font-weight: 700;
+    src: url('../fonts/montserrat-v31-latin-700.woff2') format('woff2');
+    /* Chrome 36+, Opera 23+, Firefox 39+, Safari 12+, iOS 10+ */
+}
+
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+    text-decoration: none;
+    list-style: none;
+}
+
+body {
+    margin: 0;
+    background: linear-gradient(to right, #e2e2e2, #c9d6ff);
+}
+
+.container {
+    margin: 0 auto;
+    padding: 0 20px;
+    width: 1200px;
+}
+
+.in__warpper {
+    display: flex;
+    align-items: center;
+    gap: 25px;
+    margin-top: 180px;
+    margin-left: 200px;
+    border-radius: 20px;
+    background-color: white;
+    width: 770px;
+    box-shadow: rgba(0, 0, 0, 0.35) 0px 5px 15px;
+}
+
+.form {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding: 80px 55px 80px 70px;
+    gap: 20px;
+}
+
+.left__title {
+    font-family: Montserrat;
+    font-size: 36px;
+    font-weight: 700;
+    letter-spacing: -0.5px;
+    color: black;
+}
+
+.inp__pass {
+    font-family: Montserrat;
+    font-size: 14px;
+    font-weight: 600;
+    letter-spacing: 1px;
+    width: 300px;
+    padding: 12px;
+    border-radius: 10px;
+    border: 1px solid #ddd;
+    outline: none;
+    color: #888;
+    background-color: #eee;
+}
+
+.inp__email {
+    font-family: Montserrat;
+    font-size: 14px;
+    font-weight: 600;
+    letter-spacing: 1px;
+    width: 300px;
+    padding: 12px;
+    border-radius: 10px;
+    border: 1px solid #ddd;
+    outline: none;
+    color: #515151;
+    background-color: #eee;
+}
+
+.eye__btn {
+    display: block;
+    position: absolute;
+    top: 403.5px;
+    left: 720px;
+    width: 25px;
+    height: 25px;
+    background-size: cover;
+    background-color: inherit;
+    border: none;
+    opacity: 50%;
+    outline: none;
+    background-image: url(../img/eyeOn.svg);
+}
+
+.eye__btn:hover{
+    opacity: 100%;
+}
+
+.inp__pass::placeholder,
+.inp__text::placeholder {
+    font-family: Montserrat;
+    font-size: 14px;
+    font-weight: 600;
+    letter-spacing: 1px;
+}
+
+
+.left__btn {
+    width: 120px;
+    padding: 12px;
+    text-align: center;
+    background-color: #512da8;
+    border: none;
+    outline: none;
+    color: white;
+    border-radius: 10px;
+    font-family: Montserrat;
+    font-size: 12px;
+    font-weight: 600;
+    letter-spacing: 1px;
+}
+
+.right__inner {
+    padding: 100px 20px;
+    border-radius: 90px 20px 20px 50px;
+    background-color: #512da8;
+
+}
+
+.right__holder {
+    padding: 20px;
+}
+
+.right__title {
+    font-family: Montserrat;
+    font-size: 32px;
+    font-weight: 700;
+    letter-spacing: -0.5px;
+    color: white;
+    margin-bottom: 20px;
+    text-align: center;
+}
+
+.right__text {
+    font-family: Montserrat;
+    font-size: 14px;
+    line-height: 20px;
+    font-weight: 400;
+    color: white;
+    margin-bottom: 20px;
+    text-align: center;
+}
+
+.right__btn {
+    display: block;
+    width: 120px;
+    padding: 12px;
+    text-align: center;
+    background-color: inherit;
+    border: 1px solid white;
+    outline: none;
+    color: white;
+    border-radius: 10px;
+    font-family: Montserrat;
+    font-size: 12px;
+    font-weight: 600;
+    letter-spacing: 1px;
+    margin-left: 66px;
+}

@@ -1,0 +1,351 @@
+/* montserrat-300 - latin */
+@font-face {
+    font-display: swap;
+    /* Check https://developer.mozilla.org/en-US/docs/Web/CSS/@font-face/font-display for other options. */
+    font-family: 'Montserrat';
+    font-style: normal;
+    font-weight: 300;
+    src: url('../fonts/montserrat-v31-latin-300.woff2') format('woff2');
+    /* Chrome 36+, Opera 23+, Firefox 39+, Safari 12+, iOS 10+ */
+}
+
+/* montserrat-regular - latin */
+@font-face {
+    font-display: swap;
+    /* Check https://developer.mozilla.org/en-US/docs/Web/CSS/@font-face/font-display for other options. */
+    font-family: 'Montserrat';
+    font-style: normal;
+    font-weight: 400;
+    src: url('../fonts/montserrat-v31-latin-regular.woff2') format('woff2');
+    /* Chrome 36+, Opera 23+, Firefox 39+, Safari 12+, iOS 10+ */
+}
+
+/* montserrat-500 - latin */
+@font-face {
+    font-display: swap;
+    /* Check https://developer.mozilla.org/en-US/docs/Web/CSS/@font-face/font-display for other options. */
+    font-family: 'Montserrat';
+    font-style: normal;
+    font-weight: 500;
+    src: url('../fonts/montserrat-v31-latin-500.woff2') format('woff2');
+    /* Chrome 36+, Opera 23+, Firefox 39+, Safari 12+, iOS 10+ */
+}
+
+/* montserrat-600 - latin */
+@font-face {
+    font-display: swap;
+    /* Check https://developer.mozilla.org/en-US/docs/Web/CSS/@font-face/font-display for other options. */
+    font-family: 'Montserrat';
+    font-style: normal;
+    font-weight: 600;
+    src: url('../fonts/montserrat-v31-latin-600.woff2') format('woff2');
+    /* Chrome 36+, Opera 23+, Firefox 39+, Safari 12+, iOS 10+ */
+}
+
+/* montserrat-700 - latin */
+@font-face {
+    font-display: swap;
+    /* Check https://developer.mozilla.org/en-US/docs/Web/CSS/@font-face/font-display for other options. */
+    font-family: 'Montserrat';
+    font-style: normal;
+    font-weight: 700;
+    src: url('../fonts/montserrat-v31-latin-700.woff2') format('woff2');
+    /* Chrome 36+, Opera 23+, Firefox 39+, Safari 12+, iOS 10+ */
+}
+
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+    text-decoration: none;
+    list-style: none;
+}
+
+
+body {
+    margin: 0;
+    background: linear-gradient(to right, #e2e2e2, #c9d6ff);
+}
+
+.container {
+    margin: 0 auto;
+    padding: 0 20px;
+    width: 1200px;
+}
+
+.in__warpper {
+    display: flex;
+    align-items: start;
+    gap: 25px;
+    margin-top: 180px;
+    margin-left: 200px;
+    border-radius: 20px;
+    background-color: white;
+    width: 770px;
+    box-shadow: rgba(0, 0, 0, 0.35) 0px 5px 15px;
+}
+
+.form {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding: 85px 70px 24px 50px;
+    gap: 20px;
+}
+
+.left__title {
+    font-family: Montserrat;
+    font-size: 36px;
+    font-weight: 700;
+    letter-spacing: -0.5px;
+    color: black;
+}
+
+.inp__pass {
+    font-family: Montserrat;
+    font-size: 14px;
+    font-weight: 600;
+    letter-spacing: 1px;
+    width: 300px;
+    padding: 12px;
+    border-radius: 10px;
+    border: 1px solid #ddd;
+    outline: none;
+    color: #888;
+    background-color: #eee;
+}
+
+.inp__text {
+    font-family: Montserrat;
+    font-size: 14px;
+    font-weight: 600;
+    letter-spacing: 1px;
+    width: 300px;
+    padding: 12px;
+    border-radius: 10px;
+    border: 1px solid #ddd;
+    outline: none;
+    color: #515151;
+    background-color: #eee;
+}
+
+.inp__pass::placeholder,
+.inp__text::placeholder {
+    font-family: Montserrat;
+    font-size: 14px;
+    font-weight: 600;
+    letter-spacing: 1px;
+}
+
+.right__inner {
+    padding: 100px 20px;
+    border-radius: 20px 90px 50px 20px;
+    background-color: #512da8;
+}
+
+.right__holder {
+    padding: 20px;
+}
+
+.right__title {
+    font-family: Montserrat;
+    font-size: 32px;
+    font-weight: 700;
+    letter-spacing: -0.5px;
+    color: white;
+    margin-bottom: 20px;
+    text-align: center;
+}
+
+.right__text {
+    font-family: Montserrat;
+    font-size: 14px;
+    line-height: 20px;
+    font-weight: 400;
+    color: white;
+    margin-bottom: 20px;
+    text-align: center;
+}
+
+.right__btn {
+    display: block;
+    width: 120px;
+    padding: 12px;
+    text-align: center;
+    background-color: inherit;
+    border: 1px solid white;
+    outline: none;
+    color: white;
+    border-radius: 10px;
+    font-family: Montserrat;
+    font-size: 12px;
+    font-weight: 600;
+    letter-spacing: 1px;
+    margin-left: 66px;
+}
+
+.list {
+    display: block;
+    position: absolute;
+    top: 400px;
+    background-color: white;
+    box-shadow: rgba(0, 0, 0, 0.35) 0px 5px 15px;
+    width: 305px;
+    left: 780px;
+    height: 150px;
+    border-radius: 10px;
+    padding: 5px 0 0 5px;
+    overflow-y: scroll;
+}
+
+.list::-webkit-scrollbar {
+    width: 5px;
+}
+
+.list::-webkit-scrollbar-track {
+    background: transparent;
+}
+
+.list::-webkit-scrollbar-thumb {
+    background: #888;
+    border-radius: 10px;
+}
+
+.item {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 10px;
+    width: 294px;
+    color: white;
+    font-family: Montserrat;
+    font-size: 12px;
+    font-weight: 600;
+    letter-spacing: 1px;
+    margin-bottom: 5px;
+    border-radius: 10px 0 0 10px;
+    background-color: #512da8;
+    padding: 7px 5px 7px 0;
+}
+
+.span {
+    padding: 8.6px;
+    border-radius: 10px 0 0 10px;
+    background-color: white;
+    border: 1px solid #512da8;
+    color: #512da8;
+    margin-right: 7px;
+}
+
+.btn__box {
+    display: flex;
+    align-items: center;
+    width: 45px;
+    justify-content: space-between;
+}
+
+.btn__edit {
+    display: block;
+    width: 20px;
+    height: 20px;
+    border: none;
+    outline: none;
+    background-size: contain;
+    background-color: transparent;
+    background-image: url(../img/edit.svg);
+}
+
+.btn__delete {
+    display: block;
+    width: 20px;
+    height: 20px;
+    border: none;
+    outline: none;
+    background-size: cover;
+    background-color: transparent;
+    margin-left: -65px;
+    background-image: url(../img/delete.svg);
+}
+
+.holder {
+    position: absolute;
+    background-color: white;
+    top: 310px;
+    left: 620px;
+    padding: 20px;
+    display: flex;
+    align-items: center;
+    flex-direction: column;
+    box-shadow: rgba(0, 0, 0, 0.35) 0px 5px 15px;
+}
+
+.inp {
+    font-family: Montserrat;
+    font-size: 14px;
+    font-weight: 600;
+    letter-spacing: 1px;
+    width: 300px;
+    padding: 12px;
+    border-radius: 10px;
+    border: 1px solid #ddd;
+    outline: none;
+    color: #515151;
+    background-color: #eee;
+    margin-bottom: 10px;
+}
+
+.span2 {
+    font-family: Montserrat;
+    font-size: 36px;
+    font-weight: 700;
+    letter-spacing: -0.5px;
+    color: black;
+    margin-bottom: 10px;
+}
+
+.btn__no {
+    width: 147px;
+    padding: 7px;
+    font-family: Montserrat;
+    font-size: 16px;
+    font-weight: 700;
+    color: white;
+    letter-spacing: -0.5px;
+    border-radius: 10px;
+    border: none;
+    outline: none;
+    background-color: #512da8;
+    box-shadow: rgba(0, 0, 0, 0.15) 1.95px 1.95px 2.6px;
+}
+
+.btn__yes {
+    width: 147px;
+    font-family: Montserrat;
+    font-size: 16px;
+    font-weight: 700;
+    color: white;
+    letter-spacing: -0.5px;
+    border-radius: 10px;
+    border: none;
+    outline: none;
+    padding: 7px;
+    background-color: #512da8;
+    box-shadow: rgba(0, 0, 0, 0.15) 1.95px 1.95px 2.6px;
+}
+
+.btn__yes:hover,
+.btn__no:hover {
+    background-color: white;
+    color: #512da8;
+}
+
+.none {
+    display: none;
+}
+
+.box3 {
+    display: flex;
+    align-items: center;
+    flex-direction: column;
+}
+
