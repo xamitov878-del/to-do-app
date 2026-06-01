@@ -114,6 +114,7 @@ body {
     color: #888;
     background-color: #eee;
 }
+
 .inp__email {
     font-family: Montserrat;
     font-size: 14px;
@@ -141,6 +142,7 @@ body {
     color: #515151;
     background-color: #eee;
 }
+
 .inp__phone {
     font-family: Montserrat;
     font-size: 14px;
@@ -154,10 +156,9 @@ body {
     color: #515151;
     background-color: #eee;
 }
+
 .inp__pass::placeholder,
-.inp__user::placeholder
-.inp__email::placeholder
-.inp__phone::placeholder {
+.inp__user::placeholder .inp__email::placeholder .inp__phone::placeholder {
     font-family: Montserrat;
     font-size: 14px;
     font-weight: 600;
@@ -167,8 +168,8 @@ body {
 .eye__btn {
     display: block;
     position: absolute;
-    top: 484px;
-    left: 1050px;
+    top: 487px;
+    left: calc(50% - -285px);
     width: 25px;
     height: 25px;
     background-size: cover;
@@ -179,9 +180,10 @@ body {
     background-image: url(../img/eyeOn.svg);
 }
 
-.eye__btn:hover{
+.eye__btn:hover {
     opacity: 100%;
 }
+
 .left__btn {
     width: 120px;
     padding: 12px;
@@ -202,6 +204,7 @@ body {
     border-radius: 20px 90px 50px 20px;
     background-color: #512da8;
 }
+
 .right__holder {
     padding: 20px;
 }
@@ -217,7 +220,7 @@ body {
 }
 
 .right__text {
-     font-family: Montserrat;
+    font-family: Montserrat;
     font-size: 14px;
     line-height: 20px;
     font-weight: 400;
@@ -228,7 +231,7 @@ body {
 
 .right__btn {
     display: block;
-     width: 120px;
+    width: 120px;
     padding: 12px;
     text-align: center;
     background-color: inherit;
@@ -243,7 +246,7 @@ body {
     margin-left: 66px;
 }
 
-.list{
+.list {
     position: absolute;
     top: 500px;
 }

@@ -132,7 +132,7 @@ body {
     display: block;
     position: absolute;
     top: 403.5px;
-    left: 720px;
+    left: calc(50% - 45px);
     width: 25px;
     height: 25px;
     background-size: cover;
